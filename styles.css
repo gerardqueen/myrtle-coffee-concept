@@ -139,3 +139,6 @@ fieldset{border:0;margin:0;padding:0}
 .site-footer a:hover{color:var(--gold)}
 .site-footer .base{border-top:1px solid #2E2A26;padding-top:18px;padding-bottom:28px;font-size:13px;color:#B9B3AA;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 .site-footer .base a{display:inline;padding:0;color:#B9B3AA;text-decoration:underline}
+
+.hero .eyebrow{color:var(--gold)}
+.nav{scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
